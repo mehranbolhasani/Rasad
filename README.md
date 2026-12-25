@@ -1,5 +1,9 @@
 # رصد — Rasad
 
+> **رصد دیگر به‌روز نمی‌شود.** از دی ۱۴۰۵ خبر تازه‌ای منتشر نمی‌شود و این مخزن فقط برای مرجع نگه داشته شده است.
+>
+> **Rasad is no longer running.** The site stopped updating in December 2026, and this repository is kept as a read-only reference.
+
 سامانه سبک‌وزن تجمیع اخبار بحران برای افرادی با اینترنت محدود یا ناپایدار. اخبار معتبر درباره بحران ایران-آمریکا/اسرائیل را خلاصه و به صورت صفحات ایستای فارسی با حداقل حجم منتشر می‌کند.
 
 Ultra-lightweight crisis news aggregation for people with limited or unstable internet. Summarizes reliable conflict news into minimal static Farsi pages that load fast on slow connections.
